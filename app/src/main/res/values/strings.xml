@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">空间启动器</string>
+    <string name="search_hint">搜索应用</string>
+    <string name="edit_mode">编辑</string>
+    <string name="done">完成</string>
+    <string name="folder_name_hint">文件夹名称</string>
+
+    <!-- Menu Items -->
+    <string name="menu_app_info">应用信息</string>
+    <string name="menu_permissions">权限设置</string>
+    <string name="menu_store">商店详情</string>
+    <string name="menu_uninstall">卸载</string>
+    <string name="menu_hide">隐藏</string>
+    <string name="menu_remove">移除</string>
+
+    <!-- Tab Management -->
+    <string name="add_tab">添加标签页</string>
+    <string name="rename_tab">重命名</string>
+    <string name="delete_tab">删除</string>
+
+    <!-- Control Center -->
+    <string name="control_center">控制中心</string>
+    <string name="task_center">任务中心</string>
+    <string name="notification_center">通知中心</string>
+</resources>

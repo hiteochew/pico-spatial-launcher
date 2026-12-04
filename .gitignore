@@ -1,0 +1,16 @@
+.gradle
+local.properties
+.idea
+*.log
+build
+app/release
+.kotlin
+
+# 运行/构建产物
+default.profraw
+
+# 根目录误提交的编译产物（app 模块源码里的 AndroidManifest.xml 不受影响）
+/AndroidManifest.xml
+
+# 本地 AI 规划文档
+.trae/
